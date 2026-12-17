@@ -1,0 +1,13 @@
+# torch and pytorch3d must be installed for your CUDA version first
+warp-lang==1.5.1
+taichi==1.7.4
+numpy<2
+h5py
+opencv-python
+Pillow
+plyfile
+scipy
+tqdm
+open3d
+lpips
+pytorch_msssim

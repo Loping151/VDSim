@@ -1,0 +1,12 @@
+matplotlib
+argparse
+lpips
+plyfile
+imageio-ffmpeg
+imageio
+open3d
+torchmetrics
+warp_lang==1.3.3
+numpy<2
+fpsample
+pytorch_msssim
